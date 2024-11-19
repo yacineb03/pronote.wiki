@@ -10,6 +10,7 @@
  
 3. Verifier que le cable RJ 45 est branché 
  
+![istockphoto-823397528-612x612](https://github.com/user-attachments/assets/2db182b7-19b8-4816-8f46-aae1b46fd5e5)
 
 
 ## Etape 2 : Je connecte à l'ordinateur 
