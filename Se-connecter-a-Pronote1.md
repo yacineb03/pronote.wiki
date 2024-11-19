@@ -6,10 +6,10 @@
 
 2. appuyer sur le boutton Power
  
-chnager !!!
+![632081d17dcb6f52707581b9](https://github.com/user-attachments/assets/9ee0a71a-d8ad-4994-884b-f8a6f2952400)
  
 3. Verifier que le cable RJ 45 est branché 
-![632081d17dcb6f52707581b9](https://github.com/user-attachments/assets/9ee0a71a-d8ad-4994-884b-f8a6f2952400)
+ 
 
 
 ## Etape 2 : Je connecte à l'ordinateur 
