@@ -23,6 +23,8 @@
 
 2. Taper au clavier " Google chrome "
 
+![chrome](https://github.com/user-attachments/assets/e624c2b8-4dab-4779-b570-937bcc101b17)
+
 3. Appuyer sur la touche "Entrée"
 
 ![clacier entrer](https://github.com/user-attachments/assets/b65e5c64-0cdb-4000-96ac-cdb0d348cea9)
@@ -48,6 +50,6 @@
 ![pronote atrium](https://github.com/user-attachments/assets/c9b5587f-2606-451b-8d08-9765e531b095)
 
 
-4.Cliquer sur la fèche 
+4.Cliquer sur la flèche 
 
 ![11111](https://github.com/user-attachments/assets/1ead2ac3-8563-45f2-a788-28dcc25590b8)
