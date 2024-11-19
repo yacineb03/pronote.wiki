@@ -25,6 +25,8 @@
 
 3. Appuyer sur la touche "Entrée"
 
+![clacier entrer](https://github.com/user-attachments/assets/b65e5c64-0cdb-4000-96ac-cdb0d348cea9)
+
 ## Etape 4 : Aller  sur la plateforme Atrium
 
 1. Dans la barre de recherche taper " Atrium "
